@@ -1,0 +1,58 @@
+\documentclass{article}
+
+\usepackage{booktabs} % REQUIRED for \toprule etc.
+
+\begin{document}
+
+\begin{table}[!htbp]
+\centering
+\caption{Treatment Effects on Endline Test Scores}
+\begin{tabular}{lccc}
+\toprule
+ & \multicolumn{3}{c}{Dependent variable: Endline IRT Score} \\
+\cmidrule(lr){2-4}
+ & ITT & ITT + Baseline & Multi-Arm \\
+ & (1) & (2) & (3) \\
+\midrule
+Any Treatment      & 0.163*** & 0.085*** &            \\
+                   & (0.022)  & (0.011)  &            \\
+
+Baseline Score     &           &           & 0.148*** \\
+                   &           &           & (0.013)  \\
+
+Standard Treatment &           &           & 0.129*** \\
+                   &           &           & (0.013)  \\
+
+Flexible Treatment &           & 0.909***  & 0.910*** \\
+                   &           & (0.005)   & (0.005)  \\
+
+Constant           & 0.236***  & 0.190***  & 0.127*** \\
+                   & (0.013)   & (0.006)   & (0.009)  \\
+\midrule
+Observations       & 9,676     & 9,676     & 9,676    \\
+R$^2$              & 0.006     & 0.742     & 0.744    \\
+Adjusted R$^2$     & 0.006     & 0.741     & 0.744    \\
+\bottomrule
+\multicolumn{4}{l}{\footnotesize Note: *p$<$0.1; **p$<$0.05; ***p$<$0.01}
+\end{tabular}
+\end{table}
+
+\end{document}
+  &  &  & (0.013) \\ 
+  & & & \\ 
+ Flexible Treatment &  & 0.909$^{***}$ & 0.910$^{***}$ \\ 
+  &  & (0.005) & (0.005) \\ 
+  & & & \\ 
+ Constant & 0.236$^{***}$ & 0.190$^{***}$ & 0.127$^{***}$ \\ 
+  & (0.013) & (0.006) & (0.009) \\ 
+  & & & \\ 
+\hline \\[-1.8ex] 
+Observations & 9,676 & 9,676 & 9,676 \\ 
+R$^{2}$ & 0.006 & 0.742 & 0.744 \\ 
+Adjusted R$^{2}$ & 0.006 & 0.741 & 0.744 \\ 
+\hline 
+\hline \\[-1.8ex] 
+\textit{Note:}  & \multicolumn{3}{r}{$^{*}$p$<$0.1; $^{**}$p$<$0.05; $^{***}$p$<$0.01} \\ 
+\end{tabular} 
+\end{table} 
+> 
